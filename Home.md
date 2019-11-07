@@ -12,7 +12,7 @@
 ## Rules
 - [그라운드 룰](https://github.com/connect-foundation/2019-02/wiki/01.-Ground-Rules)
 - [스크럼 규칙](https://github.com/connect-foundation/2019-02/wiki/02.-Scrum-Rules)
-- [Git flow 와 CI/CD](https://github.com/connect-foundation/2019-03/wiki/03.-Git-Flows-&-CI-CD)
+- [Git flow 와 CI/CD](https://github.com/connect-foundation/2019-02/wiki/03.-Git-Flows-&-CI-CD)
 
 ## Style Guides
 - [커밋 스타일 가이드](https://github.com/connect-foundation/2019-02/wiki/04.-Commit-Style-Guide)
