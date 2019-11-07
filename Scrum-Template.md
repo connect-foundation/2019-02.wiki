@@ -1,44 +1,34 @@
 ## 어제 한 일 🌙
 
 ### 함께 한 것 👨‍👨‍👧‍👧
-
 - `someting`
 
 ### 혼자 한 것 😎
 
 **김도현**
-
 - `someting`
 
 **김재원**
-
 - `someting`
 
 **이미림**
-
 - `someting`
 
 **조애리**
-
 - `someting`
-
 
 ### 팀원들에게 공유할 이슈 💌
 
 **김도현**
-
 - `someting`
 
 **김재원**
-
 - `someting`
 
 **이미림**
-
 - `someting`
 
 **조애리**
-
 - `someting`
 
 ## 오늘 할 일 🔥
@@ -57,18 +47,14 @@
 ### 혼자 할 것 😎
 
 **김도현**
-
 - `someting`
 
 **김재원**
-
 - `someting`
 
 **이미림**
-
 - `someting`
 
 **조애리**
-
 - `someting`
 
