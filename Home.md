@@ -39,9 +39,9 @@
 
 |date|scrum|wrap-up|
 |--|--|--|
-|2019/11/04|-|[🎁Link]()|
-|2019/11/05|[🔥Link](https://github.com/connect-foundation/2019-02/wiki/09.-Daily-Scrum#20191105)|[🎁Link](https://github.com/connect-foundation/2019-02/wiki/10.-Daily-Warp-up#2019%EB%85%84-11%EC%9B%94-04%EC%9D%BC%EC%9D%84-%EB%A7%88%EB%AC%B4%EB%A6%AC-%EC%A7%93%EA%B3%A0)|
-|2019/11/06|[🔥Link](https://github.com/connect-foundation/2019-02/wiki/09.-Daily-Scrum#20191106)|[🎁Link]()|
+|2019/11/04|-|[🎁Link](https://github.com/connect-foundation/2019-02/wiki/10.-Daily-Warp-up#2019%EB%85%84-11%EC%9B%94-04%EC%9D%BC%EC%9D%84-%EB%A7%88%EB%AC%B4%EB%A6%AC-%EC%A7%93%EA%B3%A0)|
+|2019/11/05|[🔥Link](https://github.com/connect-foundation/2019-02/wiki/09.-Daily-Scrum#20191105)|[🎁Link](https://github.com/connect-foundation/2019-02/wiki/10.-Daily-Warp-up#2019%EB%85%84-11%EC%9B%94-05%EC%9D%BC%EC%9D%84-%EB%A7%88%EB%AC%B4%EB%A6%AC-%EC%A7%93%EA%B3%A0)|
+|2019/11/06|[🔥Link](https://github.com/connect-foundation/2019-02/wiki/09.-Daily-Scrum#20191106)|[🎁Link](https://github.com/connect-foundation/2019-02/wiki/10.-Daily-Warp-up#2019%EB%85%84-11%EC%9B%94-06%EC%9D%BC%EC%9D%84-%EB%A7%88%EB%AC%B4%EB%A6%AC-%EC%A7%93%EA%B3%A0)|
 |2019/11/07|[🔥Link](https://github.com/connect-foundation/2019-02/wiki/09.-Daily-Scrum#20191107)|[🎁Link]()|
 
 
