@@ -15,7 +15,7 @@
 - [Git flow 와 CI/CD](https://github.com/connect-foundation/2019-03/wiki/03.-Git-Flows-&-CI-CD)
 
 ## Style Guides
-- [커밋 컨벤션](https://github.com/connect-foundation/2019-02/wiki/04.-Commit-Style-Guide)
+- [커밋 스타일 가이드](https://github.com/connect-foundation/2019-02/wiki/04.-Commit-Style-Guide)
 - [이슈 템플릿](https://github.com/connect-foundation/2019-02/wiki/05.-Issue-Template)
 - [풀리퀘스트 템플릿](https://github.com/connect-foundation/2019-02/wiki/06.-PR-Template)
 - [스크럼 템플릿](https://github.com/connect-foundation/2019-02/wiki/07.-Scrum-Template)
