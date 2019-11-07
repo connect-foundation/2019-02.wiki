@@ -40,8 +40,8 @@
 |date|scrum|wrap-up|
 |--|--|--|
 |2019/11/04|-|[🎁Link]()|
-|2019/11/05|[🔥Link]()|[🎁Link]()|
-|2019/11/06|[🔥Link]()|[🎁Link]()|
-|2019/11/07|[🔥Link]()|[🎁Link]()|
+|2019/11/05|[🔥Link](https://github.com/connect-foundation/2019-02/wiki/Daily-Scrum#20191105)|[🎁Link]()|
+|2019/11/06|[🔥Link](https://github.com/connect-foundation/2019-02/wiki/Daily-Scrum#20191106)|[🎁Link]()|
+|2019/11/07|[🔥Link](https://github.com/connect-foundation/2019-02/wiki/Daily-Scrum#20191107)|[🎁Link]()|
 
 
