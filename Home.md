@@ -10,8 +10,8 @@
 - [제품백로그](https://docs.google.com/spreadsheets/d/1YE7uJFBmL3xCaZYRoaxV8CroAN2vEo2TEbEWLn7zh2g/edit#gid=0)
 
 ## Rules
-- [그라운드 룰]()
-- [스크럼 규칙]()
+- [그라운드 룰](https://github.com/connect-foundation/2019-02/wiki/Ground-Rules)
+- [스크럼 규칙](https://github.com/connect-foundation/2019-02/wiki/Scrum-Rules)
 - [Git flow 와 CI/CD](https://github.com/connect-foundation/2019-02/wiki/Git-Flows-&-CI-CD)
 
 ## Style Guides
