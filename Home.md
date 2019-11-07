@@ -1,7 +1,44 @@
-# About Dropy 🐣
-> Dropy는 쉽고 직관적인 사용자 인터랙션으로 ‘프레젠테이션 채널’이라는 가상 공간을 생성하여,   
-> 스피커와 리스너 간 원활한 소통을 도와주는 온라인 서비스입니다.
+# Dropy 🐣
+> Dropy는 쉽고 직관적인 사용자 인터랙션으로 ‘프레젠테이션 채널’이라는 가상 공간을 생성하여, 스피커와 리스너 간 원활한 소통을 도와주는 온라인 서비스입니다.
+> Dropy는 새로운 스피치 문화를 만들어 갑니다.
 
-### 데일리 스크럼
-[데일리스크럼_2019_11_05](https://github.com/connect-foundation/2019-02/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC_2019_11_05)  
-[데일리스크럼_2019_11_06](https://github.com/connect-foundation/2019-02/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC_2019_11_06)
+
+## Plans
+- [기획제안서](https://docs.google.com/document/d/1cq0lBeeIKzRZLIjJfilS8NR6fAsw82SeJsl_kHOFii8/edit)
+- [화면기획서](https://docs.google.com/presentation/d/14fJYKn49Dqipuvr0yJMEFKmG6PMuUL5e1-3ZkHKOMb0/edit)
+- [제품백로그](https://docs.google.com/spreadsheets/d/1YE7uJFBmL3xCaZYRoaxV8CroAN2vEo2TEbEWLn7zh2g/edit#gid=0)
+
+## Rules
+- [그라운드 룰]()
+- [스크럼 규칙]()
+- [Git flow 와 CI/CD]()
+
+## Style Guides
+- [커밋 컨벤션]()
+- [이슈 템플릿]()
+- [풀리퀘스트 템플릿]()
+- [스크럼 템플릿]()
+- [wrap-up 템플릿]() 
+
+## Meeting Logs
+
+- [스프린트_1주차](#)
+- [스프린트_2주차](#)
+- [스프린트_3주차](#)
+- [스프린트_4주차](#)
+- [스프린트_5주차](#)
+<br>
+- [기획회의_2019_11_01]()
+- [기술회의_2019_11_01]()
+
+
+## Daily Scrum & Wrap-up
+
+|date|scrum|wrap-up|
+|--|--|--|
+|2019/11/04|-|[🎁Link]()|
+|2019/11/05|[🔥Link]()|[🎁Link]()|
+|2019/11/06|[🔥Link]()|[🎁Link]()|
+|2019/11/07|[🔥Link]()|[🎁Link]()|
+
+
