@@ -15,11 +15,11 @@
 - [Git flow 와 CI/CD](https://github.com/connect-foundation/2019-02/wiki/Git-Flows-&-CI-CD)
 
 ## Style Guides
-- [커밋 컨벤션]()
-- [이슈 템플릿]()
-- [풀리퀘스트 템플릿]()
-- [스크럼 템플릿]()
-- [wrap-up 템플릿]() 
+- [커밋 컨벤션](https://github.com/connect-foundation/2019-02/wiki/Commit-Convention)
+- [이슈 템플릿](https://github.com/connect-foundation/2019-02/wiki/Issue-Template)
+- [풀리퀘스트 템플릿](https://github.com/connect-foundation/2019-02/wiki/PR-Template)
+- [스크럼 템플릿](https://github.com/connect-foundation/2019-02/wiki/Scrum-Template)
+- [wrap-up 템플릿](https://github.com/connect-foundation/2019-02/wiki/Wrap-Up-Template) 
 
 ## Meeting Logs
 
