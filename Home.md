@@ -12,7 +12,7 @@
 ## Rules
 - [그라운드 룰]()
 - [스크럼 규칙]()
-- [Git flow 와 CI/CD]()
+- [Git flow 와 CI/CD](https://github.com/connect-foundation/2019-02/wiki/Git-Flows-&-CI-CD)
 
 ## Style Guides
 - [커밋 컨벤션]()
