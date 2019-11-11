@@ -18,13 +18,10 @@
 
 
 - Sprint Meeting Logs
-    - [스프린트_1주차](#)
+    - [스프린트_1주차](https://github.com/connect-foundation/2019-02/issues/11)
     - [스프린트_2주차](#)
     - [스프린트_3주차](#)
     - [스프린트_4주차](#)
     - [스프린트_5주차](#)
-
-- General Meeting Logs
-    - [기획회의_2019_11_04](https://github.com/connect-foundation/2019-02/issues/1)
 
 - [Daily Scrum & Wrap-up](https://github.com/connect-foundation/2019-02/wiki#daily-scrum--wrap-up)
