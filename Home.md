@@ -31,7 +31,12 @@
 - [스프린트_5주차](#)
 
 #### General Meeting Logs
-- [기획회의_2019_11_04](https://github.com/connect-foundation/2019-02/issues/1)
+- [기획회의_2019_11_04 1차](https://github.com/connect-foundation/2019-02/issues/1)
+- [기획회의_2019_11_04 2차](https://github.com/connect-foundation/2019-02/issues/4)
+- [기획회의_2019_11_05](https://github.com/connect-foundation/2019-02/issues/5)
+- [기술회의_2019_11_06](https://github.com/connect-foundation/2019-02/issues/6)
+- [기획회의_2019_11_07](https://github.com/connect-foundation/2019-02/issues/3)
+- [기술회의_2019_11_08](https://github.com/connect-foundation/2019-02/issues/8)
 
 ## Daily Scrum & Wrap-up
 
