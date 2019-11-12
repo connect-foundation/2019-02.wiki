@@ -48,6 +48,6 @@
 |2019/11/07|[🔥Link](https://github.com/connect-foundation/2019-02/wiki/09.-Daily-Scrum#20191107)|[🎁Link](https://github.com/connect-foundation/2019-02/wiki/10.-Daily-Warp-up#2019%EB%85%84-11%EC%9B%94-07%EC%9D%BC%EC%9D%84-%EB%A7%88%EB%AC%B4%EB%A6%AC-%EC%A7%93%EA%B3%A0)|
 |2019/11/08|[🔥Link](https://github.com/connect-foundation/2019-02/wiki/09.-Daily-Scrum#20191108)|[🎁Link](https://github.com/connect-foundation/2019-02/wiki/10.-Daily-Warp-up#2019%EB%85%84-11%EC%9B%94-08%EC%9D%BC%EC%9D%84-%EB%A7%88%EB%AC%B4%EB%A6%AC-%EC%A7%93%EA%B3%A0)|
 |2019/11/11|-|[🎁Link](https://github.com/connect-foundation/2019-02/wiki/10.-Daily-Warp-up#2019%EB%85%84-11%EC%9B%94-11%EC%9D%BC%EC%9D%84-%EB%A7%88%EB%AC%B4%EB%A6%AC-%EC%A7%93%EA%B3%A0)|
-|2019/11/12|[🔥Link](https://github.com/connect-foundation/2019-02/wiki/09.-Daily-Scrum#20191112)|[🎁Link]()|
+|2019/11/12|[🔥Link](https://github.com/connect-foundation/2019-02/wiki/09.-Daily-Scrum#20191112)|[🎁Link](https://github.com/connect-foundation/2019-02/wiki/10.-Daily-Warp-up#2019%EB%85%84-11%EC%9B%94-12%EC%9D%BC%EC%9D%84-%EB%A7%88%EB%AC%B4%EB%A6%AC-%EC%A7%93%EA%B3%A0)|
 
 
