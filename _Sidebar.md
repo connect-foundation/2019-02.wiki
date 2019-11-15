@@ -1,3 +1,5 @@
+- [Home](https://github.com/connect-foundation/2019-02/wiki)
+
 - Plans
     - [기획제안서](https://docs.google.com/document/d/1cq0lBeeIKzRZLIjJfilS8NR6fAsw82SeJsl_kHOFii8/edit)
     - [화면기획서](https://docs.google.com/presentation/d/14fJYKn49Dqipuvr0yJMEFKmG6PMuUL5e1-3ZkHKOMb0/edit)
