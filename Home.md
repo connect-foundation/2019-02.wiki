@@ -24,11 +24,11 @@
 ## Meeting Logs
 
 #### Sprint Meeting Logs
-- [스프린트_1주차_회의](https://github.com/connect-foundation/2019-02/issues/11) | [스프린트_1주차_회고](https://github.com/connect-foundation/2019-02/issues/20)
-- [스프린트_2주차_회의](https://github.com/connect-foundation/2019-02/issues/22) | [스프린트_2주차_회고](https://github.com/connect-foundation/2019-02/issues/22)
-- [스프린트_3주차_회의](https://github.com/connect-foundation/2019-02/issues/49) | 스프린트_3주차_회고
-- 스프린트_4주차_회의 | 스프린트_4주차_회고
-- 스프린트_5주차_회의 | 스프린트_5주차_회고
+| week | 회의 | 회고 |
+| - | - | - |
+| 1주차 | [👨‍👨‍👧‍👧Link](https://github.com/connect-foundation/2019-02/issues/11) | [🧐Link](https://github.com/connect-foundation/2019-02/issues/20) |
+| 2주차 | [👨‍👨‍👧‍👧Link](https://github.com/connect-foundation/2019-02/issues/22) | [🧐Link](https://github.com/connect-foundation/2019-02/issues/22) |
+| 3주차 | [👨‍👨‍👧‍👧Link](https://github.com/connect-foundation/2019-02/issues/49) | - |
 
 #### General Meeting Logs
 - [기획회의_2019_11_04 1차](https://github.com/connect-foundation/2019-02/issues/1)
