@@ -26,7 +26,7 @@
 #### Sprint Meeting Logs
 - [스프린트_1주차](https://github.com/connect-foundation/2019-02/issues/11)
 - [스프린트_2주차](https://github.com/connect-foundation/2019-02/issues/22)
-- [스프린트_3주차](#)
+- [스프린트_3주차](https://github.com/connect-foundation/2019-02/issues/49)
 - [스프린트_4주차](#)
 - [스프린트_5주차](#)
 
@@ -37,6 +37,8 @@
 - [기술회의_2019_11_06](https://github.com/connect-foundation/2019-02/issues/6)
 - [기획회의_2019_11_07](https://github.com/connect-foundation/2019-02/issues/3)
 - [기술회의_2019_11_08](https://github.com/connect-foundation/2019-02/issues/8)
+- [기술회의_2019_11_15](https://github.com/connect-foundation/2019-02/issues/17)
+- [기술회의_2019_11_18](https://github.com/connect-foundation/2019-02/issues/26)
 
 ## Daily Scrum & Wrap-up
 
