@@ -28,7 +28,8 @@
 | - | - | - |
 | 1주차 | [👨‍👨‍👧‍👧Link](https://github.com/connect-foundation/2019-02/issues/11) | [🧐Link](https://github.com/connect-foundation/2019-02/issues/20) |
 | 2주차 | [👨‍👨‍👧‍👧Link](https://github.com/connect-foundation/2019-02/issues/22) | [🧐Link](https://github.com/connect-foundation/2019-02/issues/22) |
-| 3주차 | [👨‍👨‍👧‍👧Link](https://github.com/connect-foundation/2019-02/issues/49) | - |
+| 3주차 | [👨‍👨‍👧‍👧Link](https://github.com/connect-foundation/2019-02/issues/49) | [🧐Link](https://github.com/connect-foundation/2019-02/issues/79) |
+| 4주차 | [👨‍👨‍👧‍👧Link](https://github.com/connect-foundation/2019-02/issues/89) | - |
 
 #### General Meeting Logs
 - [기획회의_2019_11_04 1차](https://github.com/connect-foundation/2019-02/issues/1)
