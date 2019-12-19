@@ -67,3 +67,4 @@
 |2019/12/11|[🔥Link](https://github.com/connect-foundation/2019-02/wiki/09.-Daily-Scrum#20191211)|-|
 |2019/12/12|[🔥Link](https://github.com/connect-foundation/2019-02/wiki/09.-Daily-Scrum#20191212)|-|
 |2019/12/13|[🔥Link](https://github.com/connect-foundation/2019-02/wiki/09.-Daily-Scrum#20191213)|-|
+|2019/12/13|[🔥Link](https://github.com/connect-foundation/2019-02/wiki/09.-Daily-Scrum#20191219)|-|
